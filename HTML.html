@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intro to HTML</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* *{
+        margin: 0;
+        padding: 0;
+      } */
+    </style>
+  </head>
+  <body>
+
+       <div style="background-color: yellow;">
+          I am a div
+      </div>
+        <span style="background-color: aqua;">
+          I am a span
+        </span>
+        <span style="background-color: rgb(255, 0, 170);">
+          I am a span
+        </span>
+        <div style="background-color: rgb(0, 255, 38);">
+          I am a div
+      </div>
+
+    <h1>My heading</h1>
+    <!-- <h2>Sub heading</h2>
+    <h3>Sub sections</h3>
+    <h4>Part of heading</h4>
+    <h5>Paat of heading</h5>
+    <h6>Part of heading</h6> -->
+    <p>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorum totam
+      suscipit vero in ad accusamus quasi dolore ex quae quisquam. Porro
+      consequatur quaerat fugiat incidunt! Inventore, saepe officiis? Rerum
+      reiciendis eius laboriosam autem animi vero pariatur officia consectetur
+      ab recusandae. Reiciendis soluta quo quos natus neque accusamus iste
+      porro, velit nam pariatur, exercitationem a itaque repellat similique
+      placeat culpa eaque suscipit! Dolores, vel perferendis excepturi,
+      cupiditate pariatur exercitationem possimus dignissimos reiciendis neque
+      atque itaque expedita vitae quis eveniet. Suscipit fuga accusantium ea,
+      possimus adipisci ratione, laborum deleniti cupiditate aspernatur maxime
+      dolore corporis, sapiente inventore rem ullam dicta nesciunt consequuntur
+      tenetur.
+    </p>
+
+    <a href="https://www.google.com/" target="_blank">Google Start</a>
+
+    <a href="#neel">Move to that image</a>
+    <!-- External Referencing -->
+    <p>
+      hic vel? Amet provident nemo ipsam sapiente placeat possimus maiores sed
+      tenetur molestias quo, ad veniam quasi explicabo autem voluptas odio sit
+      at consequuntur delectus earum necessitatibus praesentium quas quaerat
+      nulla? Quos assumenda minus cumque dicta voluptate commodi veniam.
+      <!-- Make the text bigger to see the result -->
+    </p>
+
+    <img
+      src="https://plus.unsplash.com/premium_photo-1664474619075-644dd191935f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000"
+      alt="A person clicking a photo"
+      width="300px"
+      height="200px"
+      id="neel"
+    />
+
+    <p>This text is <b>bold</b></p>
+    <p>This text is <i>italic</i></p>
+    <p>This text is <small>small</small></p>
+    <p>This text is <mark>yellow</mark></p>
+    <p>This text is <del>cross</del></p>
+    <p>This text is <ins>underline</ins></p>
+    <p>This text is <big>big</big></p>
+    <p>2<sup>2</sup> = 4</p>
+    <p>H<sub>2</sub>SO<sub>4</sub></p>
+
+    <blockquote cite="">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam ea alias
+      iure. Quos nisi earum commodi blanditiis consequuntur aliquid impedit
+      dolorum fugit obcaecati at!
+    </blockquote>
+
+    <table border="1">
+      <caption>
+        My Shop Purchase
+      </caption>
+
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Purchase</th>
+          <th>Cost</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Rajesh</td>
+          <td>Mobile</td>
+          <td>35000</td>
+        </tr>
+        <tr>
+          <td>Mohit</td>
+          <td>Laptap</td>
+          <td>65000</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Shrenn</td>
+          <td>Watch</td>
+          <td>10000</td>
+        </tr>
+        <tr>
+          <td>TV</td>
+          <td>40000</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="2">Total</td>
+          <td>150000</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <br>
+    <form action="" method="">
+        <label for="fname">First Name:</label><br>
+        <input type="text" id = "fname" name = "fname" placeholder="Enter your name" required>
+        <br>
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id = "lname" name="lname" placeholder="Enter your name" required>
+        <br>
+        <label for="email">Enter your Mail Address</label><br>
+        <input type="email" id = "email" name="mailid" placeholder="Enter your mail">
+        <br>
+        <label for="pass">Enter your password</label><br>
+        <input type="password" id = "pass" name="password" minlength="10" maxlength="20" placeholder="Enter your password">
+        <br>
+        <label>Select your gender</label><br>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">Female</label>
+        <br>
+        <label>Choose 2 out of 3</label><br>
+        <input type="checkbox" id = "phone" name="phone" value="samsung">
+        <label for="phone">Phone</label><br>
+        <input type="checkbox" id = "laptop" name="laptop" value="hp">
+        <label for="laptop">Laptop</label><br>
+        <input type="checkbox" id="mac" name="mac" value="m3">
+        <label for="mac">Mac</label><br>
+        <br>
+        <label for="dob">Enter your Date of Birth :</label><br>
+        <input type="date" id = "dob" name="dob"><br>
+         <!-- <label for="dob">Enter your Date of Birth :</label><br>
+        <input type="month" id = "dob" name="dob"><br> -->
+        <label for="file">Upload your resume</label>
+        <input type="file" id="file" name="uploaded">
+        <br>
+        <input type="submit" value="Submit">
+        <input type="reset">
+        <br>
+        <label for="comments">Comments</label><br>
+        <textarea name="comments" id="comments" rows="5" cols="40"></textarea>
+     
+        <br><label for="cars">Select your cars</label>
+        <br>
+        <select name= "cars" id="cars" multiple>
+            <option value="BMW">BMW</option>
+            <option value="audi">Audi</option>
+            <option value="Maruti">Maruti</option>
+            <!-- <option value="BMW">BMW</option>
+            <option value="audi">Audi</option>
+            <option value="Maruti">Maruti</option> -->
+        </select>
+        <br>
+    </form>
+
+
+    <!-- Lists in HTML -->
+     <!-- Ordered List -->
+      <!-- Unordered List -->
+       <!-- Descriptive List -->
+
+       <ol type = "i">
+        <li>Tea</li>
+        <li>Coffee</li>
+        <li>Juice</li>
+        <li>Shake</li>
+       </ol>
+
+       <ul type = "square">
+        <li>Tea</li>
+        <li>Coffee</li>
+        <li>Juice</li>
+        <li>Shake</li>
+       </ul>
+
+       <dl>
+        <dt>HTML</dt>
+        <dd>~ Hyper Text Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>~ Cascading Style Sheet</dd>
+        <dt>JS</dt>
+        <dd>~ Javascript</dd>
+       </dl>
+
+       <ol>
+        <li>Tea
+            <ul>
+                <li>Black Tea</li>
+                <li>Green Tea</li>
+                <li>Normal Tea</li>
+            </ul>
+        </li>
+
+        <li>Coffee
+            <ul>
+                <li>Black Coffee</li>
+                <li>Filter Coffee</li>
+                <li>Normal Coffee</li>
+            </ul>
+        </li>
+        <li>Juice</li>
+       </ol>
+
+       <!-- <video src="video.mp4" controls width="200px" height="200px" autoplay loop muted poster="https://images.unsplash.com/photo-1526779259212-939e64788e3c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZnJlZSUyMGltYWdlc3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000"></video>
+       <audio src="sachin.mp3" controls autoplay loop muted></audio>
+       <iframe src="https://www.wikipedia.org/" width="500px" height="500px"></iframe>
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/XZwBNDGuWGU?si=gXXCNgauR5cpXAMV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+      </body>
+</html>
